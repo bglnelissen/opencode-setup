@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ollama/devstral-small-2:24b",
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama (10.0.0.20)",
+      "options": {
+        "baseURL": "http://10.0.0.20:11434/v1"
+      },
+      "models": {
+        "wizardlm2:latest":                       { "name": "WizardLM2",             "tools": true },
+        "qwen3-coder:30b":                        { "name": "Qwen3 Coder 30B",       "tools": true },
+        "qwen3:14b":                              { "name": "Qwen3 14B",             "tools": true },
+        "qwen2.5-coder:14b":                      { "name": "Qwen2.5 Coder 14B",     "tools": true },
+        "gpt-oss:20b":                            { "name": "GPT-OSS 20B",           "tools": true },
+        "deepseek-r1:14b":                        { "name": "DeepSeek R1 14B",       "tools": true },
+        "devstral-small-2:24b":                   { "name": "Devstral Small 2 24B",  "tools": true },
+        "jobautomation/OpenEuroLLM-Dutch:latest": { "name": "OpenEuroLLM Dutch",     "tools": true }
+      }
+    }
+  }
+}
